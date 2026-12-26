@@ -176,10 +176,7 @@
 			cursor: pointer;
 		}
 
-		#overview,
-		#database,
-		#share,
-		#manual {
+		#overview {
 			position: fixed;
 			background: #ffffff;
 			z-index: 12;
@@ -190,10 +187,13 @@
 			margin: 0;
 			padding: 0;
 			display: none;
+			flex-direction: column;
 		}
 
 		#intro_scroll {
-			height: 85%;
+			flex: 1;
+			min-height: 0;
+			overflow-y: auto;
 		}
 
 		#update_scroll {
@@ -274,10 +274,7 @@
 
 		@media screen and (min-width: 768px) {
 
-			#overview,
-			#database,
-			#share,
-			#manual {
+			#overview{
 				max-width: 500px;
 			}
 
@@ -487,9 +484,7 @@
 
 		home.addEventListener("click", () => {
 			$('#overview').fadeIn();
-			$('#manual').fadeOut();
-			$('#database').fadeOut();
-			$('#share').fadeOut();
+			$('#overview').css('display', 'flex').hide().fadeIn();
 		})
 
 		const closed_btn = document.querySelector("#closed-btn");
@@ -582,7 +577,7 @@
 
 		<hr class="mt-3">
 
-		<div id="intro_scroll" class="overflow-y-scroll">
+		<div id="intro_scroll" class="overflow-y-scroll pb-5">
 
 			<h2 class="text-lg mt-3 mx-3 pb-1">はじめに</h2>
 
@@ -796,25 +791,6 @@
 		</div>
 
 	</div><!-- overview -->
-
-	<div id="share"><span id="closed-btn4" class="py-2 px-3 text-xs"><i class="fa-solid fa-arrow-left"></i></span>
-		<h1 class="text-xl pl-3 pt-3">Share</h1>
-		<span class="text-sm ja pl-6"> − シェア</span>
-
-		<hr class="mt-3">
-
-		<p class="mt-3 px-3"><img src="./img/top.png" width="100%" alt="インストール方法"></p>
-
-		<h2 class="text-lg mt-3 mb-5 mx-3 pb-1">アプリURL</h2>
-
-		<p class="mt-3 mb-5 text-sm px-3" style="word-wrap: break-word; overflow-wrap: break-word;">
-			https://linkevery2s.github.io/iamherenow/</p>
-
-		<h2 class="text-lg mt-3 mb-3 mx-3 pb-1">二次元バーコード</h2>
-
-		<img src="./img/qr.png" class="px-3" alt="二次元バーコード">
-
-	</div><!-- share -->
 
 	<!-- Google tag (gtag.js) -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-MPP84V2NHB"></script>
