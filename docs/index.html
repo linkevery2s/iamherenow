@@ -198,9 +198,10 @@
 
 		#update_scroll {
 			height: 450px;
+			background: #f2f2b0;
 		}
 
-		#closed-btn{
+		#closed-btn {
 			position: absolute;
 			top: 5px;
 			right: 5px;
@@ -211,7 +212,7 @@
 			text-align: center;
 		}
 
-		#closed-btn:hover{
+		#closed-btn:hover {
 			background: #ffffff;
 			color: #264af4;
 			border: 1px solid #264af4;
@@ -563,7 +564,6 @@
 
 			<div id="link_c">
 
-
 				<label for="message" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">URL</label>
 				<textarea id="link_url" onfocus="this.select();" rows="3"
 					class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"></textarea>
@@ -601,7 +601,8 @@
 			<h2 class="text-lg mt-5 mx-3 pb-1">使い方</h2>
 
 			<p class="text-sm px-3 mt-3">① 自分の居場所を中心キーに揃えます。</p>
-			<p class="text-sm px-3 mt-3">※GPSボタン「<i class="fa-solid fa-location-crosshairs"></i>」を利用するとGPSから現在地を表示できます。</p>
+			<p class="text-sm px-3 mt-3">※GPSボタン「<i class="fa-solid fa-location-crosshairs"></i>」を利用するとGPSから現在地を表示できます。
+			</p>
 			<p class="text-sm px-3 mt-3">② シェアボタンからシェアするアプリ（LINE、メールなど）を選択してください。</p>
 			<p class="text-sm px-3 mt-3">③ シェアするアプリにURLが読み込まれるので、送信します。</p>
 			<p class="text-sm px-3 mt-3">こうすることで、送信するお相手に自分の居場所を知らせることができます。</p>
@@ -611,170 +612,173 @@
 
 			<p class="mt-3 mb-5 text-sm px-3" style="word-wrap: break-word; overflow-wrap: break-word;">
 				https://linkevery2s.github.io/iamherenow/</p>
-	
+
 			<h2 class="text-lg mt-5 mb-3 mx-3 pb-1">二次元バーコード</h2>
-	
+
 			<img src="./img/qr.png" class="px-3" alt="二次元バーコード">
 
 
 			<h2 class="text-lg mt-5 mx-3 pb-1">更新情報</h2>
 
-			<div id="update_scroll" class="overflow-y-scroll">
+			<div id="update_scroll" class="overflow-y-scroll mt-5 mx-3">
 				<p class="text-sm px-3 mt-3">
+					・２０２６年１２月２６日<br>
+					ナビゲーションバーのGUI変更<br><br>
+
 					・２０２５年８月２３日<br>
 					3Dマップをバイナリベクトルタイルに変更<br><br>
-	
+
 					・２０２５年８月２１日<br>
 					「今ここ。」バージョンアップ（ver.10）<br>
 					3D表示機能追加<br><br>
-	
+
 					・２０２５年８月１０日<br>
 					GPSボタンアイコン変更、軽微なバグ修正<br><br>
-	
+
 					・２０２４年１１月３日<br>
 					「今ここ。」バージョンアップ（ver.9）<br>
 					Sidebar追加、位置情報表示<br><br>
-	
+
 					・２０２３年５月２８日<br>
 					「今ここ。」バージョンアップ（ver.8）<br>
 					画面構成を大幅にリニューアル。地図画面をトップ画面に変更<br><br>
-	
+
 					・２０２１年４月３日<br>
 					「今ここ。」バージョンアップ（ver.7）<br>
 					二次元バーコード機能追加<br>
 					インストール方法２パターンに変更<br>
 					アプリアイコン変更、ＯＧＰ画像設定<br><br>
-	
+
 					・２０１９年１月２６日<br>
 					ＰＷＡ対応<br>
 					全国指定緊急避難場所、雨雲レーダー削除<br><br>
-	
+
 					・２０１８年６月１７日<br>
 					全国指定緊急避難場所、雨雲レーダー搭載<br><br>
-	
+
 					・２０１８年５月１２日<br>
 					バージョンアップ（ver.7）<br><br>
-	
+
 					・２０１７年３月１日<br>
 					受信側十字キービジュアル変更<br><br>
-	
+
 					・２０１７年２月２０日<br>
 					「今ここ。」バージョンアップ（ver.6）<br>
 					緊急モード、世界地図搭載<br><br>
-	
+
 					・２０１７年２月１９日<br>
 					「今ここ。」に名称変更<br>
 					トップページレイアウト変更<br><br>
-	
+
 					・２０１７年２月１８日<br>
 					読み込み速度機能改善<br><br>
-	
+
 					・２０１７年２月１６日<br>
 					URL変更<br><br>
-	
+
 					・２０１７年１月２８日<br>
 					「今、ここにいるよ。」バージョンアップ（ver.5）<br>
 					SNSに対応<br><br>
-	
+
 					・２０１６年１２月１８日<br>
 					「今、ここにいるよ。」バージョンアップ（ver.4）<br>
 					https完全対応<br><br>
-	
+
 					・２０１６年１１月１３日<br>
 					httpsへサーバ移行<br><br>
-	
+
 					・２０１６年６月５日<br>
 					地図画面にて「Googleマップで見る」機能搭載<br><br>
-	
+
 					・２０１６年５月２７日<br>
 					地図ページを１ページのみに変更<br><br>
-	
+
 					・２０１６年５月２１日<br>
 					ベースマップ変更、プログラム動作改善を実施<br><br>
-	
+
 					・２０１６年５月１８日<br>
 					地図画面のＧＵＩを変更<br><br>
-	
+
 					・２０１６年５月７日<br>
 					「今、ここにいるよ。」バージョンアップ（ver.3）<br>
 					ハッシュＵＲＬ機能搭載、緊急モードにて電話をかけられるようにカスタマイズ実施<br><br>
-	
+
 					・２０１６年３月１３日<br>
 					地図画面の「ＧＰＳ」及び「送信」ボタンをアイコンフォントに変更<br><br>
-	
+
 					・２０１６年３月１２日<br>
 					地図画面において、上下左右に動かないように固定するカスタマイズ実施<br><br>
-	
+
 					・２０１６年３月１１日<br>
 					地図を送る画面でＵＲＬをリンクに変更<br><br>
-	
+
 					・２０１６年２月２１日<br>
 					メールソフト起動時の文字化けバグ修正<br><br>
-	
+
 					・２０１６年２月１９日<br>
 					外部リンクにＷＥＢフォント追加<br><br>
-	
+
 					・２０１６年２月１８日<br>
 					全ての地図画面にメニューバーを追加<br><br>
-	
+
 					・２０１６年２月１４日<br>
 					「緊急モード」を搭載<br><br>
-	
+
 					・２０１６年２月１３日<br>
 					文字フォントを統一<br><br>
-	
+
 					・２０１６年２月１１日<br>
 					メニューバー追加<br><br>
-	
+
 					・２０１６年２月１０日<br>
 					アプリ起動時の画面が揺らぐバグ修正<br><br>
-	
+
 					・２０１６年１月１９日<br>
 					ＳＥＯ対策実施<br><br>
-	
+
 					・２０１５年１２月６日<br>
 					「リンク集」追加<br><br>
-	
+
 					・２０１５年１１月１５日<br>
 					アイコン画像変更<br><br>
-	
+
 					・２０１５年１１月１３日<br>
 					地図画面の「トップ」、「使い方」へのリンク変更<br><br>
-	
+
 					・２０１５年１０月３１日<br>
 					画像にalt属性を追加、地図画面のボタンを大きくする<br><br>
-	
+
 					・２０１５年１０月９日<br>
 					「今、ここにいるよ。」バージョンアップ（ver.2）地図のＡＰＩ変更<br><br>
-	
+
 					・２０１５年１０月３日<br>
 					ベースマップ変更、十字キーの位置ずれバグの修正<br><br>
-	
+
 					・２０１５年９月２９日<br>
 					画像ファイル軽量化、ＳＮＳ設置ボタン一部削除<br><br>
-	
+
 					・２０１５年９月２７日<br>
 					「利用規約」更新<br><br>
-	
+
 					・２０１５年９月２６日<br>
 					「使い方」更新、地図画面修正<br><br>
-	
+
 					・２０１５年９月２６日<br>
 					「Ｑ＆Ａ」更新、jsが上手く機能しないバグ修正<br><br>
-	
+
 					・２０１５年９月２５日<br>
 					世界地図を追加<br><br>
-	
+
 					・２０１５年９月２３日<br>
 					座標を取得したURLについて、マーカーが立つようにプログラム修正<br><br>
-	
+
 					・２０１５年９月２１日<br>
 					ボタン変更、地図を全画面表示に設定変更<br><br>
-	
+
 					・２０１５年９月２０日<br>
 					「今、ここにいるよ。」（ver.1）完成
 				</p>
-	
+
 			</div>
 
 
